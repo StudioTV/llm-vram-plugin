@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "studiotv-llm-vram",
+  "version": "1.0.0",
+  "description": "Checks whether an open-weight LLM runs on a given GPU, Mac or PC, how fast, and with which file and command.",
+  "author": { "name": "StudioTV", "url": "https://studiotvai.com/llm-vram-calculator" },
+  "homepage": "https://studiotvai.com/llm-vram-calculator",
+  "license": "MIT",
+  "keywords": ["llm", "vram", "gpu", "gguf", "ollama", "llama.cpp", "vllm", "mlx", "local-llm"]
+}
