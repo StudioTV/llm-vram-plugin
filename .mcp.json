@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "studiotv-vram": { "type": "http", "url": "https://studiotvai.com/api/mcp" }
+  }
+}
