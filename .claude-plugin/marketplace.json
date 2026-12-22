@@ -1,0 +1,14 @@
+{
+  "name": "studiotv",
+  "description": "Tools of studiotvai.com for assistants and coding agents.",
+  "owner": {
+    "name": "StudioTV"
+  },
+  "plugins": [
+    {
+      "name": "studiotv-llm-vram",
+      "source": "./",
+      "description": "Checks whether an open-weight LLM runs on a given GPU, Mac or PC, how fast, and with which file and command."
+    }
+  ]
+}
